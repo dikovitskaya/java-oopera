@@ -4,7 +4,7 @@ public class Show {
     private String title;
     private int duration;
     private Director director;
-    private List<Actor> listOfActors;
+    private final List<Actor> listOfActors;
 
     public Show(String title, int duration, Director director, List<Actor> listOfActors) {
         this.title = title;
